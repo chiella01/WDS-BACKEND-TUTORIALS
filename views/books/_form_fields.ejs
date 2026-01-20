@@ -1,0 +1,23 @@
+<label >
+    Title
+    <input
+        type="text"
+        name="title"
+        id="title"
+        value="<%= book.title %>"
+        
+    />
+</label>
+
+<label>
+    Author
+    <select name="author" id="author">
+        <% authors.forEach(author => { %>
+            <option value="<%= author.id %>" 
+                <% if (author.id == book.author) { %>
+                    selected
+                <% } %>
+            ><%= author.name %></option>
+        <% }); %>
+    </select>
+</label>

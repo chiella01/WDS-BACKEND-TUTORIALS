@@ -1,0 +1,18 @@
+<h1>All authors page</h1>
+<h2>search</h2>
+<form action="/authors" method="GET">
+    <label for="name">
+        Name
+        <input
+            type="text"
+            id="name"
+            name="name"
+            value="<%= searchOptions.name %>"
+        />
+    </label>
+</form>
+<% authors.forEach(author => { %>
+    <div>
+        <h3><%= author.name %></h3>
+    </div>  
+<% }) %>
