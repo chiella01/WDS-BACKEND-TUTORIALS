@@ -21,3 +21,44 @@
         <% }); %>
     </select>
 </label>
+<div>
+    <label>
+        Published Date
+        <input
+            type="date"
+            name="publishedDate"
+            id="publishedDate"
+            value="<%= book.publishedDate ? book.publishedDate.toISOString().split('T')[0] : '' %>"
+        />
+    </label>
+</div>
+<div>
+    <label>
+        Page Count
+        <input
+            type="number"
+            name="pageCount"
+            id="pageCount"
+            value="<%= book.pageCount %>"
+        />
+    </label>
+</div>
+<div>
+    coverImage
+    <input
+        type="file"
+        name="cover"
+        id="cover"
+        accept="image/*"
+    />
+</div>
+<div>
+    <label>
+        Description
+        <textarea
+            name="description"
+            id="description"
+            rows="5"
+        ><%= book.description %></textarea>
+    </label>
+</div>
